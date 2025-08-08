@@ -1,0 +1,11 @@
+version: '3'
+services:
+  db:
+    container_name: my_db_7
+    ports:
+      - "54132:5432"
+    environment:
+      - POSTGRES_USER=${DB_USER}
+      - POSTGRES_PASSWORD=${DB_PASSWORD}
+      - POSTGRES_DB=${DB_NAME}
+    image: postgres:latest
